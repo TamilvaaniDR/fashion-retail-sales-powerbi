@@ -27,7 +27,7 @@ It helps understand sales trends, product category performance, and customer seg
 
 ## 🖼 Dashboard Preview
 ## 📊 Dashboard Preview
-![Dashboard](Screenshots/dashboard_overview.png)
+![Dashboard](Screenshot 2025-12-16 232555.png)
 
 
 ## 📁 Project Files
