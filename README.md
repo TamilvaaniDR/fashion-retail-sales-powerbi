@@ -25,9 +25,9 @@ It helps understand sales trends, product category performance, and customer seg
 - CSV Dataset
 - Git & GitHub
 
-## 🖼 Dashboard Preview
 ## 📊 Dashboard Preview
-![Dashboard](Screenshot 2025-12-16 232555.png)
+![Dashboard](Screenshots/Screenshot 2025-12-16 232555.png)
+
 
 
 ## 📁 Project Files
